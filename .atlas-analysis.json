@@ -1,0 +1,101 @@
+{
+  "projectType": "saas",
+  "projectName": "TechXP Registration Module",
+  "projectDescription": "AI-powered face recognition system for event registration and attendee management using Face++ API",
+  "theme": "almond",
+  "primaryColor": "#0b3d91",
+  "lightColor": "#3b7dd6",
+  "darkColor": "#082c6c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/face-registration",
+              "features/face-detection",
+              "features/multiple-face-detection",
+              "features/image-comparison"
+            ]
+          },
+          {
+            "group": "Administration",
+            "pages": [
+              "admin/dashboard-overview",
+              "admin/database-management",
+              "admin/system-operations",
+              "admin/backup-restore"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "config/environment-setup",
+              "config/facepp-integration",
+              "config/oauth-authentication",
+              "config/deployment"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/overview",
+              "api/registration",
+              "api/detection",
+              "api/comparison"
+            ]
+          },
+          {
+            "group": "Scripts",
+            "pages": [
+              "api/scripts/database-operations",
+              "api/scripts/image-processing",
+              "api/scripts/system-management"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time face registration with camera capture",
+    "Single and multiple face detection",
+    "Face++ API integration for facial recognition",
+    "SQLite database with automated backup system",
+    "OAuth-protected admin dashboard",
+    "Image augmentation and preprocessing",
+    "Confidence-based face matching",
+    "Event management and attendee tracking"
+  ],
+  "publicApiSurface": [
+    "/register - Register new user with face capture",
+    "/capture_single - Detect and match single face",
+    "/capture_multiple - Detect and match multiple faces",
+    "/compare_images - Compare two face images",
+    "/create_database - Initialize Face++ and SQLite databases",
+    "/populate_database - Populate database from existing images",
+    "/reset_system - Reset entire system (OAuth protected)",
+    "/verify_faceset - Verify Face++ faceset status",
+    "/list_faces - List all registered faces",
+    "create_database.py - Database backup and recreation script",
+    "populate_database.py - Batch face registration script",
+    "reset_system.py - System reset utility",
+    "compare_images.py - Image comparison script",
+    "generate_augmented.py - Image augmentation tool"
+  ]
+}
